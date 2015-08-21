@@ -1,1 +1,0 @@
-This is a mock Facebook website a classmate and I built in 2 weeks for out COMP 206 class. The rules were to have a C, Python, and Perl backend. Front end was limited to ONLY HTML. No CSS
